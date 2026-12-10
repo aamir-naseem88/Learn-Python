@@ -619,3 +619,252 @@ CHAPTER NO. 10: SET AND SET METHODS
 
 # for i in a:
 #     print(i)
+
+"""
+===========================================================================================
+CHAPTER NO. 11: DICTIONARY AND DICTIONARY METHODS
+===========================================================================================
+"""
+# my_list = [1,2,4,True, "Fatima"]
+# print(my_list[4])
+
+# my_dict1 = {
+#     "Name":"Fatima",
+#     "Age": 23
+# }
+
+# print(my_dict1)
+# print(my_dict1["Name"])
+
+# my_dict1["Age"] = 25
+# print(my_dict1)
+
+# my_dict1["Email"] = "fatima@example.com"
+# my_dict1["is_student"] = True
+
+# print(my_dict1)
+# print(my_dict1.clear())
+
+# methods of disctionary
+# my_dict1 = {
+#     "Name":"Fatima",
+#     "Age": 23
+# }
+# values()
+# print(my_dict1.values())
+# keys()
+# print(my_dict1.keys())
+# pop(key) if a key is not available then throws error
+# print(my_dict1.pop("Age"))
+# print(my_dict1)
+
+# popitem() removes last
+# print(my_dict1.popitem())
+# print(my_dict1)
+
+# get(key,"Missing!") we can use second parameter
+# print(my_dict1.get("Email"))
+# setdefault(par1, para2) it add this if not exists
+
+# clear()
+
+# items()
+# print(my_dict1.items())
+# is used to loop through dict
+
+# for key, value in my_dict1.items():
+#     print(key, value)
+
+# students = {"s1": {"name": "Ali"}, "s2": {"name": "Sara"}}
+# for sid, info in students.items():
+#     print(sid, info["name"])   
+
+
+"""
+===========================================================================================
+loops revision and pattern
+===========================================================================================
+"""
+
+# for i in range(3):      # Outer loop (0,1,2)
+#     for j in range(2):  # Inner loop (0,1)
+#         print(i, j)
+
+# output
+'''
+0 0
+0 1
+1 0
+1 1
+2 0
+2 1
+'''
+
+'''
+How it works
+
+When i = 0, the inner loop runs completely:
+
+0 0
+0 1
+
+Then i = 1:
+
+1 0
+1 1
+
+Then i = 2:
+
+2 0
+2 1
+
+'''
+
+"""
+===========================================================================================
+number table
+===========================================================================================
+"""
+
+# for i in range(5): #5 line loop (5)
+#     for j in range(5): #(0,1,2,3,4)
+#         print(i + j, end=" ")
+#     print()
+
+
+"""
+When i = 0
+
+j	i+j
+0	0
+1	1
+2	2
+3	3
+4	4
+
+0 1 2 3 4
+
+When i = 1
+j	i+j
+0	1
+1	2
+2	3
+3	4
+4	5
+
+1 2 3 4 5
+
+"""
+
+"""
+===========================================================================================
+star pyramid
+===========================================================================================
+"""
+
+# rows = 5
+
+# for i in range(1, rows + 1): #i=1
+
+#     # Spaces
+#     for j in range(rows - i): 
+#         print(" ", end="")
+
+#     # Stars
+#     for k in range(i):
+#         print("* ", end="")
+
+#     print()
+
+# for i in range(5):
+#     for j in range(i):
+#         print(" ", "*")
+# print()
+
+"""
+===========================================================================================
+square of number
+===========================================================================================
+"""
+
+# num = 1
+
+# for i in range(1, 5):
+
+#     for s in range(4 - i):
+#         print(" ", end="")
+
+#     for j in range(i):
+#         print(num ** 2, end=" ")
+#         num = num + 1
+
+#     print()
+
+"""
+===========================================================================================
+CHAPTER NO. 12: FUNCTIONS
+===========================================================================================
+"""
+# stu_1 = "ali"
+# stu_2 = "fatima"
+
+# print(stu_1, 30+25)
+# print(stu_2, 37+75)
+
+# def my_add (a, b):
+#     print(a+b)
+
+# print(my_add(23,45))
+# print(my_add(45,90))
+# print(my_add(87,75))
+
+# function sytax
+
+# def function_name (parmeter1, parameter2, ....):
+#     print(...)
+
+# function types
+# 1. user defined function
+# 2. built-in function
+# print(), len()
+
+# simple function
+
+# def arifa_function ():
+#     print("Hello this is my function.")
+
+# arifa_function()
+
+# function with parameter
+# def greet(name): #name is parameter
+#     print("hello i m:", name)
+
+# greet("arifa") #argument
+
+# def greet(name = "Guest"): #name is parameter
+#     print("hello i m:", name)
+
+# greet()
+# greet("naila")
+
+# def naila_double (x):
+#     print(x * 2)
+
+# naila_double(5)
+
+# print vs return
+
+
+# multiple parameters
+
+# def multiple_sum(*numbers):
+#     print(numbers)
+#     print(sum(numbers))
+
+# multiple_sum(2,9,6,20)
+
+# add_fun = lambda a,b: a + b
+
+# print(add_fun(2,2))
+
+
